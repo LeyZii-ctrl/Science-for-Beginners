@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Craft Lab – Science Quest for Kids</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/craft-corner.css">
+</head>
+<body data-page="crafts">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+
+    <!-- HERO: dark "control room" with a moving conveyor belt of real photos -->
+    <section class="cl-hero" aria-labelledby="page-title">
+      <div class="cl-hero-bg" aria-hidden="true"><span class="cl-orb o1"></span><span class="cl-orb o2"></span><span class="cl-orb o3"></span></div>
+      <div class="container cl-hero-in">
+        <p class="crumbs"><a href="index.html">Home</a> › Fun Zone › Craft Corner</p>
+        <span class="cl-status"><i aria-hidden="true"></i> Craft Lab online</span>
+        <h1 id="page-title">Craft <span>Lab</span></h1>
+        <p class="cl-lead">Turn trash into treasure! Pick a project, check off your materials and follow the Build Station, one step at a time. Look for the grown-up helper tag before you start.</p>
+        <div class="cl-stats" id="cl-stats" aria-label="Craft Lab numbers"></div>
+      </div>
+      <div class="cl-belt" aria-hidden="true"><div class="cl-belt-track" id="cl-belt"></div></div>
+    </section>
+
+    <!-- CONTROL DECK -->
+    <section class="cl-deck-wrap" aria-label="Find a craft">
+      <div class="container">
+        <div class="cl-deck">
+          <div class="cl-search"><svg class="cl-search-ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="craft-search" type="search" placeholder="Search crafts: bottle, bird, game…" aria-label="Search crafts" autocomplete="off">
+          </div>
+          <div class="cl-dials" id="craft-filters" role="group" aria-label="Choose a material"></div>
+          <div class="cl-row2">
+            <div class="cl-levels" id="craft-levels" role="group" aria-label="Choose how hard"></div>
+          </div>
+          <p class="cl-count" id="craft-count" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT TILES -->
+    <section class="cl-tiles-wrap" aria-labelledby="craft-title">
+      <div class="container">
+        <h2 id="craft-title" class="sr-only">All crafts</h2>
+        <div class="cl-grid" id="craft-grid"></div>
+        <p class="cl-empty" id="craft-empty" hidden>No crafts match that search. Try another word!</p>
+        <p class="cl-safety"><b>Safety first:</b> ask an adult before using scissors, nails or glue guns, and wash every item before you start.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- BUILD STATION (opens when a tile is chosen) -->
+  <dialog id="cl-modal" class="cl-modal" aria-labelledby="cl-m-title">
+    <div class="cl-m-shell">
+      <button class="cl-m-close" id="cl-close" type="button" aria-label="Close the Build Station"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="cl-confetti" id="cl-confetti" aria-hidden="true"></div>
+      <aside class="cl-m-left">
+        <div class="cl-m-art" id="cl-m-art"></div>
+        <h2 id="cl-m-title"></h2>
+        <p class="cl-m-from" id="cl-m-from"></p>
+        <div class="cl-m-chips" id="cl-m-chips"></div>
+        <section class="cl-parts" aria-labelledby="cl-parts-h">
+          <h3 id="cl-parts-h">Materials checklist <span id="cl-parts-count"></span></h3>
+          <ul id="cl-parts"></ul>
+          <div class="cl-meter" aria-hidden="true"><i id="cl-parts-bar"></i></div>
+        </section>
+      </aside>
+      <div class="cl-m-right">
+        <div class="cl-steps-head">
+          <span class="cl-step-label" id="cl-step-label"></span>
+        </div>
+        <ol class="cl-nodes" id="cl-nodes" aria-hidden="true"></ol>
+        <div class="cl-step-card" id="cl-step" aria-live="polite"></div>
+        <div class="cl-nav">
+          <button class="cl-btn ghost" id="cl-prev" type="button">‹ Back</button>
+          <button class="cl-btn go" id="cl-next" type="button">Next ›</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/data/recycling.js"></script>
+  <script src="assets/data/crafts.js"></script>
+  <script src="assets/data/craft-credits.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/craft-corner.js"></script>
+</body>
+</html>

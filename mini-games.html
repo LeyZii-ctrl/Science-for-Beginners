@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Games – Science Quest for Kids</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/fun-zone.css">
+</head>
+<body class="fz" data-page="minigames">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="fz-hero" aria-labelledby="page-title">
+      <div class="fz-hero-bg" aria-hidden="true"><span class="fz-orb o1"></span><span class="fz-orb o2"></span><span class="fz-orb o3"></span></div>
+      <div class="container fz-hero-in">
+        <p class="crumbs" id="mg-crumbs"><a href="index.html">Home</a> › Fun Zone › Mini Games</p>
+        <span class="fz-status"><i aria-hidden="true"></i> Game Zone ready</span>
+        <h1 id="page-title">Mini <span>Games</span></h1>
+        <p class="fz-lead">Pick a game and press Play. Learn about plants, animals and recycling while you have fun!</p>
+        <div class="fz-stats" aria-label="Quick numbers"><div class="fz-stat"><b data-n="4">0</b><span>Games to play</span></div><div class="fz-stat"><b data-n="8">0</b><span>Rounds per game</span></div><div class="fz-stat"><b data-n="6">0</b><span>Pairs to match</span></div></div>
+      </div>
+      <div class="fz-belt" aria-hidden="true"><div class="fz-belt-track" data-set="games"></div></div>
+    </section>
+
+    <section class="section games-bg" id="game-list" aria-label="Mini games">
+      <div class="container">
+        <ul class="game-cards">
+          <li class="game-card fz-tile p1" style="--i:0">
+            <a class="gc-thumb fz-art-img" href="#tf" tabindex="-1" aria-hidden="true"><img src="assets/images/games/true-or-false.jpg" alt="" width="720" height="405" loading="lazy"></a>
+            <div class="gc-body fz-body">
+              <h2>True or False?</h2>
+              <p>Read a fun fact about plants, animals or recycling and decide if it is true or false. You find out the answer right away. Try to build a winning streak across eight questions!</p>
+              <a class="play-btn" href="#tf"><span class="fz-play" aria-hidden="true"></span> Play<span class="sr-only"> True or False</span></a>
+            </div>
+          </li>
+          <li class="game-card fz-tile p2" style="--i:1">
+            <a class="gc-thumb fz-art-img" href="#memory" tabindex="-1" aria-hidden="true"><img src="assets/images/games/memory-match.jpg" alt="" width="720" height="405" loading="lazy"></a>
+            <div class="gc-body fz-body">
+              <h2>Memory Match</h2>
+              <p>Flip over the cards and look for pairs of matching plants or animals. Each pair you find stays open. Match all six pairs in the fewest moves to win!</p>
+              <a class="play-btn" href="#memory"><span class="fz-play" aria-hidden="true"></span> Play<span class="sr-only"> Memory Match</span></a>
+            </div>
+          </li>
+          <li class="game-card fz-tile p3" style="--i:2">
+            <a class="gc-thumb fz-art-img" href="#sort" tabindex="-1" aria-hidden="true"><img src="assets/images/games/recycling-sort.jpg" alt="" width="720" height="405" loading="lazy"></a>
+            <div class="gc-body fz-body">
+              <h2>Recycling Sort</h2>
+              <p>An item appears and you decide which bin it belongs in. Choose paper, plastic, glass or metal for each one. Sort eight items correctly to become a recycling star!</p>
+              <a class="play-btn" href="#sort"><span class="fz-play" aria-hidden="true"></span> Play<span class="sr-only"> Recycling Sort</span></a>
+            </div>
+          </li>
+          <li class="game-card fz-tile p4" style="--i:3">
+            <a class="gc-thumb fz-art-img" href="#match" tabindex="-1" aria-hidden="true"><img src="assets/images/games/match-the-picture.jpg" alt="" width="720" height="405" loading="lazy"></a>
+            <div class="gc-body fz-body">
+              <h2>Match the Picture</h2>
+              <p>A mystery photo of a plant or an animal appears on the screen. Choose the correct name from four choices. See how many you can get right in eight rounds!</p>
+              <a class="play-btn" href="#match"><span class="fz-play" aria-hidden="true"></span> Play<span class="sr-only"> Match the Picture</span></a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section games-bg" id="game-view" hidden aria-label="Game">
+      <div class="container">
+        <a class="back-link" href="#">← Back to Mini Games</a>
+        <p class="gv-kicker">Mini Games</p>
+        <h2 class="game-title" id="game-title" tabindex="-1">Game</h2>
+        <div class="game-box"><div id="game-stage"></div></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/data/animals.js"></script>
+  <script src="assets/data/plants.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/fun-zone.js"></script>
+  <script src="assets/js/games.js"></script>
+</body>
+</html>

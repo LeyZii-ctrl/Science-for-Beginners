@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Animal Explorer – Science Quest for Kids</title>
+  <meta name="description" content="Meet different animals, learn where they live, what they eat, and why they are important in nature.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="animals">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero animals leafy" aria-labelledby="page-title">
+      <div class="container hero-grid">
+        <div class="hero-anim">
+          <span class="eyebrow">Animals</span>
+          <h1 id="page-title">Animal Explorer</h1>
+          <p class="lead">Meet different animals, learn where they live, what they eat, and why they are important in nature.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#collection">Browse Animals</a>
+            <a class="btn btn-light" href="animal-quiz.html">Animal Quiz</a>
+          </div>
+        </div>
+        <div class="collage hero-anim d2" aria-hidden="true" id="animals-collage">
+          <figure class="c1"></figure><figure class="c2"></figure><figure class="c3"></figure><figure class="c4"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="collection" aria-labelledby="coll-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Animal Collection</span>
+          <h2 id="coll-title">Find an Animal</h2>
+          <p>Search by name, or choose a group to filter the collection.</p>
+        </div>
+        <div class="toolbar">
+          <div class="search" role="search">
+            <label class="sr-only" for="animal-search">Search an animal</label>
+            <span id="search-ico"></span>
+            <input type="search" id="animal-search" placeholder="Search an animal..." autocomplete="off">
+          </div>
+          <div class="filters" id="filters" role="group" aria-label="Filter animals by category"></div>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <div class="grid-animals" id="animal-grid"></div>
+        <div class="empty" id="empty" hidden>
+          <h3>No animals found</h3>
+          <p>Try a different name or choose “All Animals”.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-mint leafy" id="featured" aria-labelledby="aod-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Animal of the Day</span><h2 id="aod-title">Today's Featured Animal</h2></div>
+        <div class="featured reveal" id="featured-box"></div>
+        <p class="center" style="margin-top:1.4rem"><button class="btn btn-light" id="featured-next">Show another animal</button></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="quiz-title">
+      <div class="container">
+        <div class="band reveal">
+          <div><h2 id="quiz-title">Ready to test what you learned?</h2><p>Take the Animal Quiz: 10 questions, instant feedback and a score at the end.</p></div>
+          <a class="btn" href="animal-quiz.html">Animal Quiz</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/data/animals.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animals.js"></script>
+</body>
+</html>

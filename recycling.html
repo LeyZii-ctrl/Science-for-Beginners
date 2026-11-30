@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recycle for a Better Planet – Science Quest for Kids</title>
+  <meta name="description" content="Learn how everyday choices can help keep our environment clean.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="recycling">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="page-hero recycling leafy" aria-labelledby="page-title">
+      <div class="container hero-grid">
+        <div class="hero-anim">
+          <span class="eyebrow" style="color:var(--teal)">Recycling</span>
+          <h1 id="page-title">Recycle for a Better Planet</h1>
+          <p class="lead">Learn how everyday choices can help keep our environment clean.</p>
+          <div class="cta-row"><a class="btn btn-primary" style="background:var(--teal)" href="#materials-section">Browse the Collection</a><a class="btn btn-light" style="color:var(--ocean);border-color:var(--ocean)" href="craft-corner.html">Craft Corner</a></div>
+        </div>
+        <figure class="hero-collage hero-anim d2" style="max-width:460px"><img src="assets/images/recycling/hero-recycling-bins.png" alt="Three recycling bins labeled paper, plastic and glass standing on green grass under a blue sky" width="1000" height="750" style="aspect-ratio:4/3"></figure>
+      </div>
+    </section>
+
+    <section class="section" id="three-rs" aria-labelledby="rrr-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow" style="color:var(--teal)">The 3 R's</span><h2 id="rrr-title">Reduce, Reuse, Recycle</h2>
+          <p>Three simple habits that help us make less waste.</p></div>
+        <div class="grid-3 rrr">
+          <article class="card info-card reveal"><span class="num">STEP 1</span><h3>Reduce</h3><p>Use less in the first place. Bring a reusable bottle and bag, take only what you need, and choose items with less packaging.</p></article>
+          <article class="card info-card reveal"><span class="num">STEP 2</span><h3>Reuse</h3><p>Give things a second life. Use jars as containers, pass on clothes and toys, and write on both sides of paper.</p></article>
+          <article class="card info-card reveal"><span class="num">STEP 3</span><h3>Recycle</h3><p>Turn used materials into new things. Sort clean paper, plastic, glass and metal so they can be made into new products.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section leafy" id="materials-section" aria-labelledby="mat-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow" style="color:var(--teal)">Recycling Explorer</span><h2 id="mat-title">What Can Be Recycled?</h2>
+          <p>Choose a material to see what goes in the bin. Rules can differ in each community, so check your local guide.</p></div>
+        <div class="rc-search"><div class="search"><span data-icon="search"></span><input id="mat-search" type="search" placeholder="Search items, e.g. bottle, can, box…" aria-label="Search recycling items" autocomplete="off"></div></div>
+        <div class="filters" id="mat-filters" role="group" aria-label="Recycling materials"></div>
+        <p class="mat-desc" id="mat-desc"></p>
+        <p class="result-count" id="mat-count" aria-live="polite"></p>
+        <div class="grid-3" id="materials"></div>
+        <p class="rc-empty" id="mat-empty" hidden>No items match your search. Try another word!</p>
+      </div>
+    </section>
+
+    <section class="section bg-sky" id="journey" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow" style="color:var(--teal)">How Recycling Works</span><h2 id="journey-title">The Journey of a Bottle</h2>
+          <p>What happens after you put a clean bottle in the recycling bin?</p></div>
+        <div class="rc-journey" id="journey-steps"></div>
+      </div>
+    </section>
+
+    <section class="section" id="plastic-numbers" aria-labelledby="pn-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow" style="color:var(--teal)">Plastic Numbers</span><h2 id="pn-title">What Do the Numbers Mean?</h2>
+          <p>Look at the bottom of a plastic item. The number inside the triangle tells you what kind of plastic it is.</p></div>
+        <div class="pn-wrap reveal"><table class="pn-table"><caption class="sr-only">The 7 plastic numbers and what they mean</caption>
+          <thead><tr><th scope="col">Number</th><th scope="col">Type</th><th scope="col">Found in</th><th scope="col">What to do</th></tr></thead>
+          <tbody id="pn-body"></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="section" id="segregation" aria-labelledby="seg-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow" style="color:var(--teal)">Waste Segregation</span><h2 id="seg-title">Sort Your Waste</h2>
+          <p>Separating waste at home makes recycling and composting easier. Local rules and bin colors can differ, so always check your community's guide.</p></div>
+        <div class="bins">
+          <article class="bin green reveal" data-icon="leaf"><h3 style="color:#fff">Biodegradable</h3><p>Food scraps, leaves and other plant waste that can be composted.</p></article>
+          <article class="bin blue reveal" data-icon="recycle"><h3 style="color:#fff">Recyclable</h3><p>Clean paper, cardboard, plastic bottles, glass and metal cans.</p></article>
+          <article class="bin grey reveal" data-icon="bin"><h3 style="color:#fff">Residual</h3><p>Items that cannot be recycled or composted, like dirty wrappers.</p></article>
+          <article class="bin red reveal" data-icon="flask"><h3 style="color:#fff">Special waste</h3><p>Batteries, bulbs and chemicals. Take them to proper collection points.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-mint" aria-labelledby="facts-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow" style="color:var(--teal)">Recycling Facts</span><h2 id="facts-title">Surprising Recycling Facts</h2></div>
+        <div class="grid-3" id="facts"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="game-title">
+      <div class="container">
+        <div class="rc-cta reveal">
+          <div><h2 id="game-title">Test What You Learned</h2><p>Take the Recycling Quiz, or play the Recycling Sort game and drop each item in the right bin.</p></div>
+          <div class="cta-row"><a class="btn btn-light" href="recycling-quiz.html">Recycling Quiz</a><a class="btn btn-light" href="mini-games.html#sort">Recycling Sort Game</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-mint leafy" id="eco-challenge" aria-labelledby="eco-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow" style="color:var(--teal)">Eco Challenge</span><h2 id="eco-title">My Eco Challenge Today</h2>
+          <p>Tick each good habit you did today. Your checks are saved on this device and start fresh tomorrow.</p></div>
+        <div class="eco-box reveal">
+          <div class="eco-score"><strong id="eco-count" aria-live="polite"></strong><button class="btn btn-sm btn-light" type="button" id="eco-reset">Start over</button></div>
+          <div class="eco-bar" role="progressbar" aria-label="Eco challenge progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="eco-bar-wrap"><div id="eco-bar"></div></div>
+          <ul class="eco-list" id="eco-list"></ul>
+          <p class="eco-msg" id="eco-msg" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-sky" aria-labelledby="tips-title">
+      <div class="container split">
+        <div class="reveal"><span class="eyebrow" style="color:var(--teal)">Environmental Tips</span><h2 id="tips-title">Small Actions, Big Difference</h2>
+          <p style="margin-top:1rem">Everyone can help protect the environment. Try these ideas at home and at school.</p></div>
+        <ul class="tip-list reveal" style="margin-top:0">
+          <li>Carry a reusable water bottle and shopping bag.</li>
+          <li>Turn off lights and water when you are not using them.</li>
+          <li>Rinse and sort recyclables instead of throwing everything together.</li>
+          <li>Compost fruit and vegetable scraps if you can.</li>
+          <li>Pick up litter safely and never throw trash in nature.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/data/recycling.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var esc = SFB.esc;
+      var grid = document.getElementById("materials"), filters = document.getElementById("mat-filters"),
+          count = document.getElementById("mat-count"), desc = document.getElementById("mat-desc"),
+          search = document.getElementById("mat-search"), empty = document.getElementById("mat-empty");
+      var active = "All Materials", query = "";
+      var matText = { "All Materials": "Browse all " + RECYCLING_ITEMS.length + " items, or pick a material below." };
+      RECYCLING_MATERIALS.forEach(function (m) { RECYCLING_CATEGORIES.forEach(function (c) { if (m.name.toLowerCase().indexOf(c.toLowerCase()) === 0) matText[c] = m.text; }); });
+
+      /* ----- item cards ----- */
+      grid.innerHTML = RECYCLING_ITEMS.map(function (m) {
+        var pic = SFB.img("assets/images/recycling/" + RECYCLING_FOLDERS[m.cat], m.image, m.name);
+        var href = "recycling-details.html?id=" + m.id;
+        var ideas = m.ideas.map(function (d) { return "<span>" + esc(d.t) + "</span>"; }).join("");
+        return '<article class="card item-card rc rc-' + m.cat.toLowerCase() + ' reveal"><a class="img-wrap" href="' + href + '" tabindex="-1" aria-hidden="true">' + pic + '</a><div class="card-body"><span class="badge">' + esc(m.cat) + '</span><h3>' + esc(m.name) + '</h3><p>' + esc(m.short) + '</p>' +
+          '<p class="rc-tip"><b>How to recycle:</b> ' + esc(m.tip) + '</p><p class="rc-tip"><b>Becomes:</b> ' + esc(m.becomes) + '</p>' +
+          '<p class="rc-ideas"><b>Reuse ideas:</b><br>' + ideas + '</p>' +
+          '<div class="rc-card-btns"><a class="btn btn-sm btn-primary" style="background:var(--teal)" href="' + href + '">Learn More<span class="sr-only"> about ' + esc(m.name) + '</span></a></div></div></article>';
+      }).join("");
+      var els = [].slice.call(grid.children);
+
+      /* ----- filters + search ----- */
+      filters.innerHTML = ["All Materials"].concat(RECYCLING_CATEGORIES).map(function (c) {
+        return '<button class="chip" type="button" aria-pressed="' + (c === active) + '" data-cat="' + c + '">' + c + '</button>'; }).join("");
+      var haystack = RECYCLING_ITEMS.map(function (m) {
+        return (m.name + " " + m.cat + " " + m.short + " " + m.ideas.map(function (d) { return d.t; }).join(" ")).toLowerCase(); });
+      function apply() {
+        var n = 0;
+        RECYCLING_ITEMS.forEach(function (m, i) {
+          var ok = (active === "All Materials" || m.cat === active) && (!query || haystack[i].indexOf(query) > -1);
+          els[i].hidden = !ok; if (ok) n++;
+        });
+        count.textContent = "Showing " + n + " of " + RECYCLING_ITEMS.length + " recyclable items";
+        desc.textContent = matText[active] || "";
+        empty.hidden = n !== 0;
+        SFB.observe(grid);
+      }
+      filters.addEventListener("click", function (e) {
+        var b = e.target.closest(".chip"); if (!b) return;
+        active = b.dataset.cat;
+        [].forEach.call(filters.querySelectorAll(".chip"), function (x) { x.setAttribute("aria-pressed", x === b); });
+        apply();
+      });
+      search.addEventListener("input", function () { query = search.value.trim().toLowerCase(); apply(); });
+      apply();
+
+      /* ----- journey of a bottle ----- */
+      document.getElementById("journey-steps").innerHTML = RECYCLING_STEPS.map(function (s) {
+        return '<div class="step reveal"><h3>' + esc(s.t) + '</h3><p>' + esc(s.d) + '</p></div>'; }).join("");
+
+      /* ----- plastic numbers ----- */
+      var pnClass = { 1: "good", 2: "good", 5: "good", 4: "mid", 3: "hard", 6: "hard", 7: "hard" };
+      document.getElementById("pn-body").innerHTML = PLASTIC_CODES.map(function (c) {
+        return '<tr class="pn-' + (pnClass[c.n] || "mid") + '"><td><span class="pn-num" aria-label="Number ' + c.n + '">' + c.n + '</span></td><td><b>' + esc(c.abbr) + '</b><br>' + esc(c.name) + '</td><td>' + esc(c.found) + '</td><td>' + esc(c.note) + '</td></tr>'; }).join("");
+
+      /* ----- facts ----- */
+      document.getElementById("facts").innerHTML = RECYCLING_FACTS.map(function (f) {
+        return "<article class=\"card big-fact reveal\"><strong>" + esc(f.big) + "</strong><p>" + esc(f.text) + "</p></article>"; }).join("");
+
+      /* ----- eco challenge (saved per day in this browser) ----- */
+      var ecoList = document.getElementById("eco-list"), ecoCount = document.getElementById("eco-count"),
+          ecoBar = document.getElementById("eco-bar"), ecoWrap = document.getElementById("eco-bar-wrap"), ecoMsg = document.getElementById("eco-msg");
+      var today = new Date().toISOString().slice(0, 10), KEY = "sfb-eco-" + today, checked = [];
+      try { checked = JSON.parse(localStorage.getItem(KEY) || "[]"); } catch (e) { checked = []; }
+      function save() { try { localStorage.setItem(KEY, JSON.stringify(checked)); } catch (e) {} }
+      function paintEco() {
+        var n = checked.length, total = ECO_CHALLENGES.length, pct = Math.round(n / total * 100);
+        ecoCount.textContent = n + " of " + total + " habits done today";
+        ecoBar.style.width = pct + "%"; ecoWrap.setAttribute("aria-valuenow", pct);
+        ecoMsg.textContent = n === total ? "Amazing! You are an Eco Hero today!" : n >= 4 ? "Great work! Keep going!" : n > 0 ? "Good start! Every small habit helps." : "";
+      }
+      ecoList.innerHTML = ECO_CHALLENGES.map(function (t, i) {
+        return '<li><label><input type="checkbox" data-i="' + i + '"' + (checked.indexOf(i) > -1 ? " checked" : "") + '><span>' + esc(t) + '</span></label></li>'; }).join("");
+      ecoList.addEventListener("change", function (e) {
+        var cb = e.target; if (!cb.matches("input")) return;
+        var i = +cb.dataset.i, at = checked.indexOf(i);
+        if (cb.checked && at < 0) checked.push(i); if (!cb.checked && at > -1) checked.splice(at, 1);
+        save(); paintEco();
+      });
+      document.getElementById("eco-reset").addEventListener("click", function () {
+        checked = []; save(); [].forEach.call(ecoList.querySelectorAll("input"), function (x) { x.checked = false; }); paintEco();
+      });
+      paintEco();
+      SFB.observe();
+    });
+  </script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

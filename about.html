@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About – Science Quest for Kids</title>
+  <meta name="description" content="Making Science Fun and Easy to Understand.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="page-hero about leafy" aria-labelledby="page-title">
+      <div class="container hero-grid">
+        <div class="hero-anim">
+          <span class="eyebrow">About</span>
+          <h1 id="page-title">Making Science Fun and Easy to Understand</h1>
+          <p class="lead">Science Quest for Kids is an educational website that helps young learners explore the natural world through clear explanations, real photographs and interactive activities.</p>
+        </div>
+        <figure class="hero-collage hero-anim d2"><img src="assets/images/home/hero-seedling.jpg" alt="Two hands holding a young green seedling growing from a small mound of soil" width="437" height="422"></figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="intro-title">
+      <div class="container about-grid">
+        <div class="reveal"><span class="eyebrow">Project Introduction</span><h2 id="intro-title">Why This Website Exists</h2>
+          <p style="margin-top:1rem">Science can feel big and confusing at first. This website breaks it into friendly topics so beginners can learn step by step. Learners can search for animals, read short facts, take quizzes and discover how plants and recycling connect to the world around them.</p>
+          <p>Animals, Plants and Recycling each have their own explorer, detail pages and quiz, and there are mini games and fun facts to enjoy too.</p></div>
+        <div class="reveal"><h3 style="margin-bottom:1rem">Educational Objectives</h3>
+          <ul class="check-list">
+            <li>Help learners recognize and describe common animals and their habitats.</li>
+            <li>Explain what animals eat and why each one matters in nature.</li>
+            <li>Introduce how plants grow and what they need to live.</li>
+            <li>Encourage the habits of reducing, reusing and recycling.</li>
+            <li>Build curiosity and confidence through quizzes and exploration.</li>
+          </ul></div>
+      </div>
+    </section>
+
+    <section class="section bg-mint leafy" aria-labelledby="who-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Learners and Topics</span><h2 id="who-title">Who It Is For and What It Covers</h2></div>
+        <div class="grid-3">
+          <article class="card info-card reveal"><div class="ico" data-icon="users"></div><h3>Intended Learners</h3><p>Beginners, especially elementary students, along with parents and teachers who guide them.</p></article>
+          <article class="card info-card sky reveal"><div class="ico" data-icon="book"></div><h3>Topics Covered</h3><p>Animals, Plants and Recycling, from living things and habitats to caring for the environment.</p></article>
+          <article class="card info-card yellow reveal"><div class="ico" data-icon="target"></div><h3>Importance of Science Education</h3><p>Learning science early builds curiosity, careful observation and problem-solving skills.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Why Learn Science?</span><h2 id="why-title">Why Learn Science?</h2>
+          <p>Science helps us ask questions and find answers about the world.</p></div>
+        <div class="grid-3">
+          <article class="card info-card reveal"><div class="ico" data-icon="paw"></div><h3>Understand Animals</h3><p>Science shows us how animals live, what they eat and how they depend on their habitats.</p></article>
+          <article class="card info-card reveal"><div class="ico" data-icon="sprout"></div><h3>Understand Plants</h3><p>We learn how plants make food, give us oxygen and provide food for people and animals.</p></article>
+          <article class="card info-card sky reveal"><div class="ico" data-icon="globe"></div><h3>Protect the Environment</h3><p>Science helps us understand pollution and waste, and find ways to protect nature for the future.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Ourselves</span><h2 id="team-title">Meet the Team</h2>
+          <p>The members and developers behind this website.</p></div>
+        <div class="team-grid" id="team-grid"></div>
+      </div>
+    </section>
+
+    <section class="section bg-white" id="credits" aria-labelledby="cred-title">
+      <div class="container" style="max-width:1000px">
+        <div class="section-head reveal"><span class="eyebrow">Image Credits</span><h2 id="cred-title">Photo Sources and Licenses</h2>
+          <p>Open a category to see every photo, its file name, source link, photographer and license.</p></div>
+        <div class="cred-acc" id="cred-acc"></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/data/animals.js?v=3"></script>
+  <script src="assets/data/plants.js?v=3"></script>
+  <script src="assets/data/recycling.js?v=3"></script>
+  <script src="assets/data/crafts.js?v=3"></script>
+  <script src="assets/data/craft-credits.js?v=3"></script>
+  <script src="assets/js/main.js?v=3"></script>
+  <script>
+    /* Photo Sources and Licenses: one collapsible section per category, built from the data files */
+    document.addEventListener('DOMContentLoaded', function () {
+      var esc = SFB.esc, todo = '<td class="todo">To be added</td>';
+      var byName = function (a, b) { return a.name.localeCompare(b.name); };
+      var isUrl = function (v) { return /^https?:\/\//.test(v || ''); };
+      var cell = function (v, isLink) {
+        if (!v) return todo;
+        return isLink && isUrl(v) ? '<td><a class="src-link" href="' + esc(v) + '" target="_blank" rel="noopener" title="' + esc(v) + '">View Source ↗</a></td>' : '<td>' + esc(v) + '</td>';
+      };
+      var gimg = function (q, label) { return '<td><a class="src-link" href="https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q) + '" target="_blank" rel="noopener" aria-label="Search Google Images for ' + esc(label) + '">Search ↗</a></td>'; };
+      var table = function (cols, rows) {
+        return '<div class="cred-scroll"><table class="cred-table"><thead><tr>' + cols.map(function (c) { return '<th scope="col" class="' + c[1] + '">' + c[0] + '</th>'; }).join('') + '</tr></thead><tbody>' + rows.join('') + '</tbody></table></div>';
+      };
+      /* each category is built on its own, so one missing or broken data file can never blank the whole section */
+      var groups = [], problems = [];
+      var add = function (name, build) {
+        try { var r = build(); groups.push({ name: name, n: r.rows.length, body: table(r.cols, r.rows) }); }
+        catch (e) { problems.push(name); if (window.console) console.warn('Photo credits: could not build ' + name, e); }
+      };
+      add('Animals', function () { return { cols: [['Animal', 'c-name'], ['Image file', 'c-file'], ['Source', 'c-src'], ['Google Images', 'c-go']],
+        rows: ANIMALS.slice().sort(byName).map(function (a) { return '<tr><th scope="row">' + esc(a.name) + '</th><td class="file">' + esc(a.image) + '</td>' + cell(a.credit && a.credit.source, true) + gimg(a.name + ' animal', a.name) + '</tr>'; }) }; });
+      add('Plants', function () { return { cols: [['Plant', 'c-name'], ['Category', 'c-cat'], ['Image file', 'c-file'], ['Source', 'c-src'], ['Google Images', 'c-go']],
+        rows: PLANTS.slice().sort(byName).map(function (p) { return '<tr><th scope="row">' + esc(p.name) + '</th><td>' + esc(p.cat) + '</td><td class="file">' + esc(PLANT_FOLDERS[p.cat] + '/' + p.image) + '</td>' + cell(p.credit && p.credit.source, true) + gimg(p.name + ' plant', p.name) + '</tr>'; }) }; });
+      add('Recycling', function () { return { cols: [['Item', 'c-name'], ['Material', 'c-cat'], ['Image file', 'c-file'], ['Source', 'c-src'], ['Google Images', 'c-go']],
+        rows: RECYCLING_ITEMS.slice().sort(byName).map(function (r) { return '<tr><th scope="row">' + esc(r.name) + '</th><td>' + esc(r.cat) + '</td><td class="file">' + esc(RECYCLING_FOLDERS[r.cat] + '/' + r.image) + '</td>' + cell(r.credit && r.credit.source, true) + gimg(r.name + ' recycling', r.name) + '</tr>'; }) }; });
+      add('Craft Lab', function () { return { cols: [['Craft', 'c-name'], ['Material', 'c-cat'], ['Image file', 'c-file'], ['Source', 'c-src'], ['License', 'c-cat'], ['Google Images', 'c-go']],
+        rows: ALL_CRAFTS.slice().sort(function (a, b) { return a.title.localeCompare(b.title); }).map(function (c) {
+          var cr = (typeof CRAFT_CREDITS !== 'undefined' && CRAFT_CREDITS[c.id]) || {};
+          return '<tr><th scope="row">' + esc(c.title) + '</th><td>' + esc(c.cat) + '</td><td class="file">' + esc('crafts/' + c.id + '.jpg') + '</td>' + cell(cr.source, true) + cell(cr.license, false) + gimg(c.title + ' craft recycled ' + c.cat.toLowerCase(), c.title) + '</tr>'; }) }; });
+      document.getElementById('cred-acc').innerHTML = groups.map(function (g, i) {
+        return '<details class="cred-group reveal"><summary><span class="cg-name">' + g.name + '</span><span class="cg-count">' + g.n + ' reference' + (g.n === 1 ? '' : 's') + '</span></summary>' + g.body + '</details>';
+      }).join('');
+      if (problems.length) document.getElementById('cred-acc').insertAdjacentHTML('beforeend', '<p class="credit-line">Could not load: ' + problems.join(', ') + '. Check that its data file is in assets/data/ and refresh with Ctrl+F5.</p>');
+      if (window.SFB && SFB.observe) SFB.observe(document.getElementById('cred-acc'));
+    });
+  </script>
+
+  <script>
+    /* Team members. To add a photo, put the file in assets/images/team/ and set photo, e.g. photo: 'aaron.jpg' */
+    document.addEventListener('DOMContentLoaded', function () {
+      var TEAM = [
+        {name:'Aaron James Adano', role:'Developer', photo:'aaronadano.jpg'},
+        {name:'Bea Nicole Cunanan', role:'Designer', photo:'beacunanan.jpg'},
+        {name:'Joseph Perez', role:'Accessibility Checker', photo:'josephperez.jpg'},
+        {name:'Jianna Rhainz Reovoca', role:'Documentation Officer', photo:'jiannareovoca.jpg'}
+      ];
+      var esc = function (s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); };
+      document.getElementById('team-grid').innerHTML = TEAM.map(function (m) {
+        var frame = m.photo
+          ? '<img src="assets/images/team/' + esc(m.photo) + '" alt="Photo of ' + esc(m.name) + '" loading="lazy">'
+          : '<span class="frame-hint">Photo here</span>';
+        return '<article class="card team-card reveal"><div class="photo-frame' + (m.photo ? '' : ' empty') + '">' + frame + '</div><h3>' + esc(m.name) + '</h3><p>' + esc(m.role) + '</p></article>';
+      }).join('');
+      if (window.SFB && SFB.observe) SFB.observe();
+    });
+  </script>
+</body>
+</html>

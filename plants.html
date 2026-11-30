@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plants Explorer – Science Quest for Kids</title>
+  <meta name="description" content="Discover the amazing world of plants and learn how they grow.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="plants">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="page-hero plants leafy" aria-labelledby="page-title">
+      <div class="container hero-grid">
+        <div class="hero-anim">
+          <span class="eyebrow">Plants</span>
+          <h1 id="page-title">Plants Explorer</h1>
+          <p class="lead">Discover the amazing world of plants and learn how they grow.</p>
+          <div class="cta-row"><a class="btn btn-primary" href="#discover">Discover Plants</a></div>
+        </div>
+        <figure class="hero-collage hero-anim d2"><img src="assets/images/backgrounds/plants-collage.jpg" alt="Collage of colorful flower gardens and a sunny park with trees" width="800" height="800"></figure>
+      </div>
+    </section>
+
+    <section class="section" id="discover" aria-labelledby="disc-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Discover Plants</span><h2 id="disc-title">Plant Categories</h2>
+          <p>Plants come in many shapes and sizes. Here are the groups we will explore.</p></div>
+        <div class="filters" id="plant-filters" role="group" aria-label="Plant categories"></div>
+        <p class="result-count" id="plant-count" aria-live="polite"></p>
+        <div class="grid-animals" id="plant-grid"></div>
+        <div class="soon" id="plants-soon" hidden><span data-icon="sprout" style="width:34px;display:inline-block"></span><span id="soon-text">More plants are coming soon!</span></div>
+      </div>
+    </section>
+
+    <section class="section bg-mint leafy" aria-labelledby="grow-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">How Plants Grow</span><h2 id="grow-title">From Seed to Plant</h2>
+          <p>Most plants start life as a tiny seed and go through these stages.</p></div>
+        <div class="steps">
+          <div class="step reveal"><h3>Seed</h3><p>A seed holds a tiny baby plant and stored food.</p></div>
+          <div class="step reveal"><h3>Germination</h3><p>With water and warmth, the seed swells and a root grows down.</p></div>
+          <div class="step reveal"><h3>Seedling</h3><p>A shoot grows up toward the light and the first leaves open.</p></div>
+          <div class="step reveal"><h3>Mature plant</h3><p>Roots, stem and leaves grow bigger and stronger.</p></div>
+          <div class="step reveal"><h3>Flowers and seeds</h3><p>Many plants make flowers, then fruits and new seeds.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="need-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">What Plants Need</span><h2 id="need-title">Four Things Plants Need</h2></div>
+        <div class="grid-4">
+          <article class="card info-card yellow reveal"><div class="ico" data-icon="sun"></div><h3>Sunlight</h3><p>Leaves capture light energy to make food.</p></article>
+          <article class="card info-card sky reveal"><div class="ico" data-icon="drop"></div><h3>Water</h3><p>Roots take in water that moves up through the plant.</p></article>
+          <article class="card info-card reveal"><div class="ico" data-icon="wind"></div><h3>Air</h3><p>Plants take in carbon dioxide from the air through tiny openings in their leaves.</p></article>
+          <article class="card info-card reveal"><div class="ico" data-icon="mountain"></div><h3>Nutrients and space</h3><p>Soil provides minerals, and room to grow lets roots and leaves spread out.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-sky" id="photosynthesis" aria-labelledby="photo-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Photosynthesis</span><h2 id="photo-title">How Plants Make Their Own Food</h2>
+          <p>Photosynthesis is the process plants use to turn light energy, water and carbon dioxide into sugar and oxygen. It happens mostly in the green parts of leaves.</p></div>
+        <div class="photo-flow reveal">
+          <div class="flow-box sun">Sunlight<small>energy</small></div><span class="flow-arrow">+</span>
+          <div class="flow-box water">Water<small>from the roots</small></div><span class="flow-arrow">+</span>
+          <div class="flow-box co2">Carbon dioxide<small>from the air</small></div><span class="flow-arrow">→</span>
+          <div class="flow-box mid">Leaves<small>photosynthesis</small></div><span class="flow-arrow">→</span>
+          <div class="flow-box sugar">Sugar<small>food for the plant</small></div><span class="flow-arrow">+</span>
+          <div class="flow-box oxygen">Oxygen<small>released into the air</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="quiz-title">
+      <div class="container">
+        <div class="band reveal">
+          <div><h2 id="quiz-title">Ready to test what you learned?</h2><p>Take the Plant Quiz: 10 questions, instant feedback and a score at the end.</p></div>
+          <a class="btn" href="plant-quiz.html">Plant Quiz</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/data/plants.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/plants.js"></script>
+</body>
+</html>

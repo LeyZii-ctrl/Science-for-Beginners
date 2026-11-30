@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Science Quest for Kids – Explore, Discover, and Learn Science</title>
+  <meta name="description" content="Discover amazing animals, explore the world of plants, and learn how to protect our planet through recycling.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero leafy" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow hero-anim">Science Quest for Kids</span>
+          <h1 id="hero-title" class="hero-anim d2">Explore, Discover, and <span>Learn Science!</span></h1>
+          <p class="lead hero-anim d3">Discover amazing animals, explore the world of plants, and learn how to protect our planet through recycling.</p>
+          <div class="cta-row hero-anim d4">
+            <a class="btn btn-primary" href="#topics">Start Exploring</a>
+          </div>
+        </div>
+        <div class="collage hero-anim d3" aria-hidden="true">
+          <div class="hero-chip"><span id="chip-ico" style="display:contents"></span>Real nature photos</div>
+          <figure class="c1"></figure><figure class="c2"></figure><figure class="c3"></figure><figure class="c4"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Topics -->
+    <section class="section" id="topics" aria-labelledby="topics-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Explore Topics</span>
+          <h2 id="topics-title">Three Ways to Explore Science</h2>
+          <p>Pick a topic and start learning at your own pace.</p>
+        </div>
+        <div class="grid-3" id="topic-grid"></div>
+      </div>
+    </section>
+
+    <!-- Did You Know -->
+    <section class="section bg-mint leafy" aria-labelledby="dyk-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Did You Know?</span><h2 id="dyk-title">Amazing Science Facts</h2></div>
+        <div class="facts-box reveal">
+          <span class="fact-tag" id="fact-tag">Science</span>
+          <p class="fact-text" id="fact-text" aria-live="polite"></p>
+          <div class="fact-controls">
+            <button class="btn btn-light btn-sm" id="fact-prev" aria-label="Previous fact">← Previous</button>
+            <div class="dots" id="fact-dots" aria-hidden="true"></div>
+            <button class="btn btn-primary btn-sm" id="fact-next" aria-label="Next fact">Next →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learning Categories -->
+    <section class="section" aria-labelledby="cat-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Learning Categories</span>
+          <h2 id="cat-title">What You Will Learn</h2>
+          <p>Our lessons group science into three big ideas that connect with each other.</p>
+        </div>
+        <div class="grid-3" id="learn-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    /* Home-only rendering (cards are data-driven to keep markup small) */
+    document.addEventListener('DOMContentLoaded', function () {
+      var I = SFB.ICONS;
+      [['c1','assets/images/animals','tiger.jpg','Tiger'],['c2','assets/images/home','hero-recycling-bins.jpg','Recycling bins'],['c3','assets/images/home','hero-lily.jpg','Lily'],['c4','assets/images/home','hero-seedling.jpg','Seedling']].forEach(function (c) {
+        document.querySelector('.collage .' + c[0]).innerHTML = SFB.img(c[1], c[2], c[3]).replace('alt="' + c[3] + '"', 'alt=""').replace('loading="lazy"', 'loading="eager"');
+      });
+      document.getElementById('chip-ico').innerHTML = I.paw.replace('<svg', '<svg style="width:22px;height:22px"');
+      var topics = [
+        {k:'animals', t:'Animals', d:'Discover amazing creatures and their habitats.', h:'animals.html', icon:I.paw, img:true},
+        {k:'plants', t:'Plants', d:'Explore how plants grow and why they are important.', h:'plants.html', icon:I.sprout, big:I.leaf, photo:'topic-plants.jpg', alt:'A colorful flower garden bed'},
+        {k:'recycling', t:'Recycling', d:'Learn how small actions can help protect our planet.', h:'recycling.html', icon:I.recycle, big:I.recycle, photo:'topic-recycling.jpg', alt:'Recyclable bottles, cans and paper around a recycling symbol'}
+      ];
+      document.getElementById('topic-grid').innerHTML = topics.map(function (c) {
+        var pic = c.img
+          ? SFB.img('assets/images/animals', 'lion.jpg', 'A lion resting in the shade')
+          : SFB.img('assets/images/home', c.photo, c.alt);
+        return '<article class="card topic-card ' + c.k + ' reveal"><div class="topic-wrap"><div class="topic-img ' + c.k + '">' + pic +
+          '</div><span class="topic-icon">' + c.icon + '</span></div><div class="topic-body"><h3>' + c.t + '</h3><p>' + c.d +
+          '</p><a class="btn" href="' + c.h + '">Explore ' + c.t + '</a></div></article>';
+      }).join('');
+      var cats = [
+        {i:I.sprout, t:'Living Things', d:'Meet animals and plants, see how they grow, what they need to live and how they are grouped.', c:''},
+        {i:I.mountain, t:'Nature and Habitats', d:'Find out where living things make their homes, from savannas and forests to oceans and the Arctic.', c:'sky'},
+        {i:I.globe, t:'Caring for the Environment', d:'Learn how reducing, reusing and recycling can keep our planet clean and healthy.', c:'yellow'}
+      ];
+      document.getElementById('learn-grid').innerHTML = cats.map(function (c) {
+        return '<article class="card info-card ' + c.c + ' reveal"><div class="ico">' + c.i + '</div><h3>' + c.t + '</h3><p>' + c.d + '</p></article>';
+      }).join('');
+      SFB.observe();
+    });
+  </script>
+</body>
+</html>
